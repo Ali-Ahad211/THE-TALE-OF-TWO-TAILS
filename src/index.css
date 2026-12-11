@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-deep-teal: #075B50;
+  --color-forest-green: #104F46;
+  --color-soft-teal: #398B78;
+  --color-warm-orange: #F58B24;
+  --color-golden-yellow: #FFC75A;
+  --color-sunset-red: #D94337;
+  --color-mountain-blue: #547C85;
+  --color-dark-charcoal: #192321;
+  --color-warm-cream: #FFF2D8;
+
+  --font-display: 'Lilita One', cursive, sans-serif;
+  --font-hand: 'Londrina Solid', cursive, sans-serif;
+  --font-serif: 'Fraunces', serif;
+  --font-sans: 'Plus Jakarta Sans', sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: auto; /* Managed by Lenis */
+    background-color: #075B50;
+    color: #FFF2D8;
+  }
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+    background-color: #075B50;
+  }
+}
+
+/* Custom font utility classes */
+.font-display {
+  font-family: 'Lilita One', cursive, sans-serif;
+  letter-spacing: 0.02em;
+}
+
+.font-hand {
+  font-family: 'Londrina Solid', cursive, sans-serif;
+  letter-spacing: 0.03em;
+}
+
+.font-serif {
+  font-family: 'Fraunces', serif;
+}
+
+.font-sans {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+/* Lenis smooth scroll recommended CSS */
+html.lenis, html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+.lenis.lenis-scrolling iframe {
+  pointer-events: none;
+}
+
+/* Custom scrollbar matching cinematic palette */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #075B50;
+}
+::-webkit-scrollbar-thumb {
+  background: #398B78;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #F58B24;
+}
+
+/* Atmospheric cloud drifts */
+@keyframes cloudFloatSlow {
+  0% { transform: translateX(0); }
+  50% { transform: translateX(25px); }
+  100% { transform: translateX(0); }
+}
+
+.animate-cloud-float {
+  animation: cloudFloatSlow 18s ease-in-out infinite;
+}

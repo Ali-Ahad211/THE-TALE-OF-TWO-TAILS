@@ -1,0 +1,6 @@
+{
+  "name": "The Tale of Two Tails — 3D Scrollytelling Experience",
+  "description": "A cinematic 3D scrollytelling journey following a vintage pickup truck through transforming landscapes, exploring empathy, friendship, and understanding beyond differences.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
